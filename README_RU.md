@@ -45,7 +45,7 @@
 
 ```text
 src/test/java/com/github/streams/
-├── learn/
+├── learn/ru/
 │   ├── concepts/
 │   ├── gatherers/
 │   ├── intermediate_operations/
