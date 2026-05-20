@@ -33,21 +33,21 @@ If you are searching for **Java Stream API exercises**, **Java stream interview-
 
 ### Learning path
 
-1. Start with [`learn/concepts`](./src/test/java/com/github/streams/learn/concepts/)
-2. Review [`learn/intermediate_operations`](./src/test/java/com/github/streams/learn/intermediate_operations/)
-3. Review [`learn/terminal_operations`](./src/test/java/com/github/streams/learn/terminal_operations/)
+1. Start with [`learn/concepts`](./src/test/java/com/github/streams/learn/en/concepts/)
+2. Review [`learn/intermediate_operations`](./src/test/java/com/github/streams/learn/en/intermediate_operations/)
+3. Review [`learn/terminal_operations`](./src/test/java/com/github/streams/learn/en/terminal_operations/)
 4. Solve [`practice/a_easy_problems`](./src/test/java/com/github/streams/practice/a_easy_problems/)
 5. Move to [`practice/b_medium_problems`](./src/test/java/com/github/streams/practice/b_medium_problems/)
 6. Finish with [`practice/c_hard_problems`](./src/test/java/com/github/streams/practice/c_hard_problems/)
 7. Explore [`practice/functional_interfaces`](./src/test/java/com/github/streams/practice/functional_interfaces/)
-8. Explore gatherer notes in [`learn/gatherers`](./src/test/java/com/github/streams/learn/gatherers/) and gatherer exercises in [`practice/gatherers`](./src/test/java/com/github/streams/practice/gatherers/)
+8. Explore gatherer notes in [`learn/gatherers`](./src/test/java/com/github/streams/learn/en/gatherers/) and gatherer exercises in [`practice/gatherers`](./src/test/java/com/github/streams/practice/gatherers/)
 
 For a topic-by-topic index, open [`TOPICS.md`](./TOPICS.md).
 
 #### Repository structure
 ```text
 src/test/java/com/github/streams/
-├── learn/
+├── learn/en/
 │   ├── concepts/
 │   ├── gatherers/
 │   ├── intermediate_operations/

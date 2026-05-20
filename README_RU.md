@@ -27,14 +27,17 @@
 
 ### План обучения
 
-1. Начните с [`learn/concepts`](https://www.google.com/search?q=./src/test/java/com/github/streams/learn/concepts/)
-2. Изучите [`learn/intermediate_operations`](https://www.google.com/search?q=./src/test/java/com/github/streams/learn/intermediate_operations/)
-3. Изучите [`learn/terminal_operations`](https://www.google.com/search?q=./src/test/java/com/github/streams/learn/terminal_operations/)
-4. Решите задачи в [`practice/a_easy_problems`](https://www.google.com/search?q=./src/test/java/com/github/streams/practice/a_easy_problems/)
-5. Переходите к [`practice/b_medium_problems`](https://www.google.com/search?q=./src/test/java/com/github/streams/practice/b_medium_problems/)
-6. Завершите уровень в [`practice/c_hard_problems`](https://www.google.com/search?q=./src/test/java/com/github/streams/practice/c_hard_problems/)
-7. Изучите [`practice/functional_interfaces`](https://www.google.com/search?q=./src/test/java/com/github/streams/practice/functional_interfaces/)
-8. Ознакомьтесь с заметками о сборщиках в [`learn/gatherers`](https://www.google.com/search?q=./src/test/java/com/github/streams/learn/gatherers/) и упражнениями по ним в [`practice/gatherers`](https://www.google.com/search?q=./src/test/java/com/github/streams/practice/gatherers/)
+
+1. Начните с [`learn/concepts`](./src/test/java/com/github/streams/learn/ru/concepts/)
+2. Изучите [`learn/intermediate_operations`](./src/test/java/com/github/streams/learn/ru/intermediate_operations/)
+3. Изучите [`learn/terminal_operations`](./src/test/java/com/github/streams/learn/ru/terminal_operations/)
+4. Решите задачи в [`practice/a_easy_problems`](./src/test/java/com/github/streams/practice/a_easy_problems/)
+5. Переходите к [`practice/b_medium_problems`](./src/test/java/com/github/streams/practice/b_medium_problems/)
+6. Завершите уровень в [`practice/c_hard_problems`](./src/test/java/com/github/streams/practice/c_hard_problems/)
+7. Изучите [`practice/functional_interfaces`](./src/test/java/com/github/streams/practice/functional_interfaces/)
+8. Ознакомьтесь с заметками о сборщиках в [`learn/gatherers`](./src/test/java/com/github/streams/learn/ru/gatherers/) и упражнениями [`practice/gatherers`](./src/test/java/com/github/streams/practice/gatherers/)
+
+
 
 Тематический указатель доступен в файле [`TOPICS.md`](https://www.google.com/search?q=./TOPICS.md).
 
